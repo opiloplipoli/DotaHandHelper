@@ -1,0 +1,11 @@
+.vs/
+.nuget/
+packages/
+x64/
+x86/
+Debug/
+Release/
+*.exe
+*.pdb
+*.user
+*.suo
